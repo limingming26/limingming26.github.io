@@ -29,7 +29,7 @@ The generator replaces only the marked paper blocks in `index.html` and `publica
 
 ## Presentation agreed on December 6, 2026
 
-The homepage features eight papers on economic resources, gender, and education, followed by four on gender, work, and labor markets. The education order is AJS, forthcoming BJSE, published Sex Roles, Social Science Research, ESR, Psychological Science, the HSSC assets manuscript, and the housing institutions study. The work order is WES, Sex Roles revision, RSSM, and the published HSSC gig-economy article. Summaries remain collapsed and open directly on the homepage.
+The homepage features eight papers on economic resources, gender, and education, followed by four on gender, work, and labor markets. The education order is forthcoming BJSE, published Sex Roles, AJS, Social Science Research, ESR, Psychological Science, the HSSC assets manuscript, and the housing institutions study. The work order is WES, Sex Roles revision, RSSM, and the published HSSC gig-economy article. Summaries remain collapsed and open directly on the homepage.
 
 Publications follows the December 6 CV in these sections:
 

@@ -307,6 +307,23 @@ p {
     margin-bottom: 0;
 }
 
+.teaching-timeline article {
+    align-items: start;
+    row-gap: 8px;
+}
+
+.teaching-timeline .course-info {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+}
+
+.teaching-timeline .course-info h3,
+.teaching-timeline .course-info p {
+    margin: 0;
+}
+
 .project-list {
     display: grid;
     gap: 22px;
