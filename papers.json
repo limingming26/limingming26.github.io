@@ -1,0 +1,375 @@
+{
+  "homepage_groups": [
+    {
+      "id": "stem-education-work",
+      "title": "Economic Resources, Gender, and Education",
+      "papers": [
+        "paper-34",
+        "paper-38",
+        "paper-35",
+        "paper-33",
+        "paper-37",
+        "paper-40",
+        "paper-39",
+        "paper-36"
+      ]
+    },
+    {
+      "id": "gig-informal-digital",
+      "title": "Gender, Work, and Labor Markets",
+      "aliases": [
+        "labor-market-segmentation"
+      ],
+      "papers": [
+        "paper-50",
+        "paper-46",
+        "paper-52",
+        "paper-49"
+      ]
+    }
+  ],
+  "publication_sections": [
+    {
+      "id": "published-accepted",
+      "title": "Published and Accepted Journal Articles",
+      "nav_title": "Published and accepted",
+      "aliases": [
+        "education-stem"
+      ],
+      "groups": [
+        {
+          "title": "Sociology, Inequality, Education and Work",
+          "papers": [
+            "paper-38",
+            "paper-35",
+            "paper-43",
+            "paper-70",
+            "paper-48",
+            "paper-53",
+            "paper-49",
+            "paper-54",
+            "paper-55",
+            "paper-72",
+            "paper-56",
+            "paper-57",
+            "paper-44"
+          ]
+        },
+        {
+          "title": "Other Interdisciplinary Research",
+          "aliases": [
+            "additional-research",
+            "other-research",
+            "energy-environment"
+          ],
+          "papers": [
+            "paper-69",
+            "paper-71",
+            "paper-59",
+            "paper-60",
+            "paper-61",
+            "paper-62",
+            "paper-63",
+            "paper-64",
+            "paper-65",
+            "paper-66"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review-revision",
+      "title": "Manuscripts under Review and Revision",
+      "nav_title": "Under review and revision",
+      "aliases": [
+        "work-labor"
+      ],
+      "groups": [
+        {
+          "title": "Revision and Resubmission",
+          "papers": [
+            "paper-33",
+            "paper-50",
+            "paper-46"
+          ]
+        },
+        {
+          "title": "Submitted or Under Review",
+          "papers": [
+            "paper-34",
+            "paper-37",
+            "paper-40",
+            "paper-39",
+            "paper-52",
+            "paper-47",
+            "paper-51",
+            "paper-73"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "work-in-progress",
+      "title": "Work in Progress",
+      "nav_title": "Work in progress",
+      "groups": [
+        {
+          "papers": [
+            "paper-36",
+            "paper-74",
+            "paper-41",
+            "paper-42"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "book-chapters",
+      "title": "Book Chapters",
+      "nav_title": "Book chapters",
+      "groups": [
+        {
+          "papers": [
+            "chapter-1"
+          ]
+        }
+      ]
+    }
+  ],
+  "papers": [
+    {
+      "id": "paper-34",
+      "citation_html": "<p class=\"citation\"><strong>Mingming Li*</strong> and Wilfred Uunk. “Economic Opportunity and the Formation of Gendered STEM Aspirations: Security, Returns, and Accessibility.”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status\">Under external review</span> <em>American Journal of Sociology</em>.</p>",
+      "summary_html": "<details class=\"paper-summary\"><summary>Research summary</summary><p>Across 61 countries and regions, adolescents’ gender gaps in aspirations for mathematics-related work are wider at higher GDP per capita and with longer maternity benefits. Higher relative wages in professional and technical occupations and a larger share of women in STEM occupations correspond to narrower gaps. Similar gaps can arise from different aspiration levels among girls and boys. By distinguishing economic conditions, occupational rewards, and women’s representation, the study clarifies how national opportunities relate to gendered occupational aspirations.</p>\n<p class=\"draft-request\"><a href=\"mailto:Mingming.Li@uibk.ac.at?subject=Draft%20request%3A%20Economic%20Opportunity%20and%20the%20Formation%20of%20Gendered%20STEM%20Aspirations%3A%20Security%2C%20Returns%2C%20and%20Accessibility\">Draft available upon request</a></p></details>"
+    },
+    {
+      "id": "paper-38",
+      "citation_html": "<p class=\"citation\"><strong>Mingming Li*</strong> and Wilfred Uunk. “Gender and the Realisation of STEM Credentials in Urban China.”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status\">Forthcoming</span> <em>British Journal of Sociology of Education</em>.</p>",
+      "summary_html": "<details class=\"paper-summary\"><summary>Research summary</summary><p>Among urban STEM graduates in China, women and men appear equally likely to hold jobs matching their degrees when fields are pooled. Within broad fields, employed women are about nine percentage points less likely to have a match; women’s concentration in medicine masks this disadvantage in aggregate comparisons. Women are also more often outside paid work as homemakers, particularly when they have young children. The study shows how inequality in the use of STEM credentials can be overlooked unless field composition and care-related non-employment are examined.</p>\n<p class=\"draft-request\"><a href=\"mailto:Mingming.Li@uibk.ac.at?subject=Draft%20request%3A%20Gender%20and%20the%20Realisation%20of%20STEM%20Credentials%20in%20Urban%20China\">Draft available upon request</a></p></details>"
+    },
+    {
+      "id": "paper-35",
+      "citation_html": "<p class=\"citation\">Wilfred Uunk and <strong>Mingming Li*</strong>. 2026. “<a href=\"https://doi.org/10.1007/s11199-026-01654-1\">Does Societal Affluence Increase the Gender Gap in STEM Graduation? A Longitudinal Assessment.</a>”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status published\">Published</span> <em>Sex Roles</em> 92(3), 19. </p>",
+      "summary_html": "<details class=\"paper-summary\"><summary>Research summary</summary><p>Following STEM graduation patterns in 113 countries from 1999 to 2023, this study finds that rising societal affluence is associated with a wider gender gap. The widening is linked to higher STEM graduation odds among men and varies across fields of study. The study advances the debate on the affluence paradox by tracing change within countries and identifying the gender-specific patterns that aggregate gaps can conceal.</p>\n<p class=\"draft-request\"><a href=\"https://doi.org/10.1007/s11199-026-01654-1\">Read published article</a></p></details>"
+    },
+    {
+      "id": "paper-33",
+      "citation_html": "<p class=\"citation\"><strong>Mingming Li*</strong>. “Household Income and Gendered STEM Choice: Evidence from Germany.”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status\">Under review after major revision</span> <em>Social Science Research</em>.</p>",
+      "summary_html": "<details class=\"paper-summary\"><summary>Research summary</summary><p>Among students entering higher education in Germany, women from higher-income families are less likely to choose STEM, and the gender gap is wider at higher income levels. This pattern persists after accounting for vocational interests, gender-role attitudes, and job values, while comparable gender differences are not clearly established for wealth. By distinguishing household income from accumulated assets, the study shows how family economic advantage can accompany greater gender segregation in educational specialization.</p>\n<p class=\"draft-request\"><a href=\"mailto:Mingming.Li@uibk.ac.at?subject=Draft%20request%3A%20Household%20Income%20and%20Gendered%20STEM%20Choice%3A%20Evidence%20from%20Germany\">Draft available upon request</a></p></details>"
+    },
+    {
+      "id": "paper-37",
+      "citation_html": "<p class=\"citation\"><strong>Mingming Li*</strong> and Wilfred Uunk. “Gendered Entry, Convergent Exit: The Association of Occupational Interests and Labor Market Signals with STEM Educational Trajectories.”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status\">Under external review</span> <em>European Sociological Review</em>.</p>",
+      "summary_html": "<details class=\"paper-summary\"><summary>Research summary</summary><p>Following German students over time, this study finds that occupational interests account for much of the gender gap in STEM entry. Once students enter STEM, higher earnings premiums are associated with less switching out, whereas longer working hours relative to other occupations are associated with more switching out. These later patterns are similar for women and men. The findings connect cultural and economic explanations of educational inequality by showing why entry and persistence require different accounts.</p>\n<p class=\"draft-request\"><a href=\"mailto:Mingming.Li@uibk.ac.at?subject=Draft%20request%3A%20Gendered%20Entry%2C%20Convergent%20Exit%3A%20The%20Association%20of%20Occupational%20Interests%20and%20Labor%20Market%20Signals%20with%20STEM%20Educational%20Trajectories\">Draft available upon request</a></p></details>"
+    },
+    {
+      "id": "paper-40",
+      "citation_html": "<p class=\"citation\"><strong>Mingming Li*</strong>. “The gender-equality paradox in mathematics-related occupational aspirations varies by societal measure and geographic comparison.”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status\">Under external review</span> <em>Psychological Science</em>.</p>",
+      "summary_html": "<details class=\"paper-summary\"><summary>Research summary</summary><p>Using TIMSS data on 1,027,136 Grade 8 students across 59 education systems from 2011 to 2023, this study examines how gender gaps in aspirations for mathematics-related work vary across societal measures and geographic comparisons. More affluent societies show wider gaps across the main analytic samples, while findings for gender equality differ by measure and regional comparison. Societal measures add little to the prediction of individual aspirations once mathematics attitudes are included, and no measure clearly improves prediction of gender gaps in education systems excluded from model fitting. The study separates cross-national comparisons from predictive generalization, clarifying which claims about the gender-equality paradox the evidence supports.</p>\n<p class=\"draft-request\"><a href=\"mailto:Mingming.Li@uibk.ac.at?subject=Draft%20request%3A%20The%20gender-equality%20paradox%20in%20mathematics-related%20occupational%20aspirations%20varies%20by%20societal%20measure%20and%20geographic%20comparison\">Draft available upon request</a></p></details>"
+    },
+    {
+      "id": "paper-39",
+      "citation_html": "<p class=\"citation\"><strong>Mingming Li*</strong> and Wilfred Uunk. “Assets beyond Housing and Gendered Entry into Science and Engineering among Homeowning Families in China.”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status\">Under external review</span> <em>Humanities and Social Sciences Communications</em>.</p>",
+      "summary_html": "<details class=\"paper-summary\"><summary>Research summary</summary><p>Among Chinese homeowning families, women whose households hold liquid financial or productive assets beyond the home are more likely to enter science and engineering. The adjusted difference is about 13 percentage points, while the association among men is small and imprecisely estimated. This gender contrast persists after accounting for income and net wealth. The findings are consistent with resources supporting women’s entry into male-dominated fields and show why asset composition matters for understanding gendered educational opportunity.</p>\n<p class=\"draft-request\"><a href=\"mailto:Mingming.Li@uibk.ac.at?subject=Draft%20request%3A%20Assets%20beyond%20Housing%20and%20Gendered%20Entry%20into%20Science%20and%20Engineering%20among%20Homeowning%20Families%20in%20China\">Draft available upon request</a></p></details>"
+    },
+    {
+      "id": "paper-36",
+      "citation_html": "<p class=\"citation\"><strong>Mingming Li</strong> and Maria Charles*. “From Housing Institutions to Gendered Fields of Study: The Educational Conversion of Institutional Advantage in Marketizing China.”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status\">Work in progress</span></p>",
+      "summary_html": "<details class=\"paper-summary\"><summary>Research summary</summary><p>Using Chinese family panel data, this study links historical housing institutions to gendered engineering choices. Greater exposure to housing appreciation, measured through cities’ earlier state-sector housing investment, is associated with a wider male–female gap in engineering entry. This association is stronger in families with more traditional gender norms. The findings connect market transition to educational stratification, showing how advantages rooted in public housing can remain relevant to gendered specialization across generations.</p>\n<p class=\"draft-request\"><a href=\"mailto:Mingming.Li@uibk.ac.at?subject=Draft%20request%3A%20From%20Housing%20Institutions%20to%20Gendered%20Fields%20of%20Study%3A%20The%20Educational%20Conversion%20of%20Institutional%20Advantage%20in%20Marketizing%20China\">Email about this project</a></p></details>"
+    },
+    {
+      "id": "paper-50",
+      "citation_html": "<p class=\"citation\">Xinyi Wei, Ru Jia, and <strong>Mingming Li*</strong>. “Platform Access and Conditional Occupational Membership among Women Ride-Hailing Drivers in China.”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status\">Major revision</span> <em>Work, Employment and Society</em>.</p>",
+      "summary_html": "<details class=\"paper-summary\"><summary>Research summary</summary><p>Interviews and follow-up accounts from women ride-hailing drivers in China show that platform access does not secure lasting recognition as a competent worker. Passengers repeatedly reopened judgments of competence, while ratings and complaint records extended these encounters beyond individual trips. Drivers’ growing confidence could coexist with reduced or ended participation as they navigated care, health, and earnings pressures. The study develops conditional occupational membership to show why access, recognition, and sustainable participation are distinct dimensions of inclusion.</p>\n<p class=\"draft-request\"><a href=\"mailto:Mingming.Li@uibk.ac.at?subject=Draft%20request%3A%20Platform%20Access%20and%20Conditional%20Occupational%20Membership%20among%20Women%20Ride-Hailing%20Drivers%20in%20China\">Draft available upon request</a></p></details>"
+    },
+    {
+      "id": "paper-46",
+      "citation_html": "<p class=\"citation\">Tianhe Chen and <strong>Mingming Li*</strong>. “Algorithmic Benevolent Sexism: Female Ride-Hailing Drivers and the Paradox of Platform Protection in China.”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status\">Under review after minor revision</span> <em>Sex Roles</em>.</p>",
+      "summary_html": "<details class=\"paper-summary\"><summary>Research summary</summary><p>Interviews with 21 women ride-hailing drivers in China reveal how protection can be experienced as both reassuring and restrictive. Drivers described passenger scrutiny that carried consequences through ratings and complaints, alongside safety arrangements they associated with fewer opportunities for profitable trips. The concept of algorithmic benevolent sexism captures this tension between protection and opportunity, extending research on sexism to workers’ experiences of opaque platform governance.</p>\n<p class=\"draft-request\"><a href=\"mailto:Mingming.Li@uibk.ac.at?subject=Draft%20request%3A%20Algorithmic%20Benevolent%20Sexism%3A%20Female%20Ride-Hailing%20Drivers%20and%20the%20Paradox%20of%20Platform%20Protection%20in%20China\">Draft available upon request</a></p></details>"
+    },
+    {
+      "id": "paper-49",
+      "citation_html": "<p class=\"citation\">Jiachen Han, <strong>Mingming Li*</strong>, Shi Li, and Yingying Hu. 2024. “<a href=\"https://doi.org/10.1057/s41599-024-04172-1\">The widening gender wage gap in the gig economy in China: the impact of digitalisation.</a>”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status published\">Published</span> <em>Humanities and Social Sciences Communications</em> 11(1), 1639. </p>",
+      "summary_html": "<details class=\"paper-summary\"><summary>Research summary</summary><p>Drawing on Chinese labor-force surveys from 2014 to 2018, this study finds a wider gender wage gap in gig work in more digitally developed settings. The gap is especially pronounced among older and married workers, and wage decomposition attributes most of it to differences in returns to observed characteristics. These findings challenge the expectation that digital expansion will automatically close pay gaps, directing attention to who gains from changing labor-market opportunities.</p>\n<p class=\"draft-request\"><a href=\"https://doi.org/10.1057/s41599-024-04172-1\">Read published article</a></p></details>"
+    },
+    {
+      "id": "paper-48",
+      "citation_html": "<p class=\"citation\"><strong>Mingming Li*</strong>, Xinyun Hu, Keyan Jin, and Jiachen Han. 2025. “<a href=\"https://doi.org/10.1016/j.actpsy.2025.105301\">Exploring factors influencing entry into the gig economy: A study of Chinese workers.</a>”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status published\">Published</span> <em>Acta Psychologica</em> 259, 105301. </p>",
+      "summary_html": "<details class=\"paper-summary\"><summary>Research summary</summary><p>Using Chinese labor-force survey data, this study examines how earnings, flexibility, gender, and employment conditions relate to participation in gig work. Machine learning and regression identify wages and work flexibility as leading predictors, while women are less likely than men to participate. The findings place the economic attractions of gig work alongside unequal participation, bringing worker motivations and structural constraints into a common account of entry into flexible employment.</p>\n<p class=\"draft-request\"><a href=\"https://doi.org/10.1016/j.actpsy.2025.105301\">Read published article</a></p></details>"
+    },
+    {
+      "id": "paper-52",
+      "citation_html": "<p class=\"citation\"><strong>Mingming Li*</strong> and Xinxin Ma. “Who Holds the Protected Job? Labor Contracts and the Gendered Division of Earnings within Chinese Couples.”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status\">Under external review</span> <em>Research in Social Stratification and Mobility</em>.</p>",
+      "summary_html": "<details class=\"paper-summary\"><summary>Research summary</summary><p>Matched spousal data from China show that wives earn less when only husbands hold protected jobs than when both partners do. Couples with this arrangement also have the widest husband–wife wage gaps among the arrangements compared. Young children are associated with wives’ non-employment, highlighting an additional constraint on paid work. By treating employment protection as a couple-level arrangement, the study connects labor-market segmentation to the distribution of earnings and opportunities within households.</p>\n<p class=\"draft-request\"><a href=\"mailto:Mingming.Li@uibk.ac.at?subject=Draft%20request%3A%20Who%20Holds%20the%20Protected%20Job%3F%20Labor%20Contracts%20and%20the%20Gendered%20Division%20of%20Earnings%20within%20Chinese%20Couples\">Draft available upon request</a></p></details>"
+    },
+    {
+      "id": "paper-47",
+      "citation_html": "<p class=\"citation\">Tianhe Chen and <strong>Mingming Li*</strong>. “Algorithmic Collaboration and Negotiated Dependence: Gendered Claim-Making and Platform Governance in China’s Ride-Hailing Sector.”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status\">Submitted</span> <em>Journal of Industrial Relations</em>.</p>",
+      "summary_html": "<details class=\"paper-summary\"><summary>Research summary</summary><p>Drawing on 21 interviews, this study shows how women ride-hailing drivers learn platform rules, share practical knowledge, and press for safer and fairer working conditions. Their accounts also reveal tensions in this reliance, as arrangements perceived as protective and metrics rewarding continuous availability could limit access to profitable work. The concept of algorithmic collaboration links everyday adaptation to demands for better governance, showing how worker agency develops within dependence on the platform.</p>\n<p class=\"draft-request\"><a href=\"mailto:Mingming.Li@uibk.ac.at?subject=Draft%20request%3A%20Algorithmic%20Collaboration%20and%20Negotiated%20Dependence%3A%20Gendered%20Claim-Making%20and%20Platform%20Governance%20in%20China%E2%80%99s%20Ride-Hailing%20Sector\">Draft available upon request</a></p></details>"
+    },
+    {
+      "id": "paper-51",
+      "citation_html": "<p class=\"citation\"><strong>Mingming Li</strong> and Xinxin Ma*. “Gender wage gaps across the social insurance divide: Distributional evidence from China.”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status\">With editor</span> <em>Labour Economics</em>.</p>",
+      "summary_html": "<details class=\"paper-summary\"><summary>Research summary</summary><p>Using the 2014–2018 China Labor-force Dynamics Survey, this study compares gender wage gaps among non-agricultural employees with and without employment-related medical or pension coverage. Adjusted gaps are 0.09–0.16 log points larger among uncovered employees across all nine deciles of the conditional wage distribution. Accounting for selection into covered and uncovered jobs does not significantly change the average difference between their gender wage gaps. The study shows how social insurance coverage identifies a dimension of gender pay inequality that overlaps only partly with written contracts.</p>\n<p class=\"draft-request\"><a href=\"mailto:Mingming.Li@uibk.ac.at?subject=Draft%20request%3A%20Gender%20wage%20gaps%20across%20the%20social%20insurance%20divide%3A%20Distributional%20evidence%20from%20China\">Draft available upon request</a></p></details>"
+    },
+    {
+      "id": "paper-53",
+      "citation_html": "<p class=\"citation\"><strong>Mingming Li*</strong>, Xinyun Hu, and Keyan Jin. 2025. “<a href=\"https://doi.org/10.1177/21582440251327015\">The Return on Education and the Gender Wage Gap in China: A Sector Perspective.</a>”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status published\">Published</span> <em>SAGE Open</em> 15(2), 21582440251327015. </p>",
+      "summary_html": "<details class=\"paper-summary\"><summary>Research summary</summary><p>Urban household surveys from 2004 and 2013 show that an additional year of education carried a larger wage return for women than for men overall. In the private sector, returns to schooling rose across the wage distribution for both women and men. These differences help explain why rising educational attainment can narrow the average gender wage gap while leaving substantial disparities within sectors.</p>\n<p class=\"draft-request\"><a href=\"https://doi.org/10.1177/21582440251327015\">Read published article</a></p></details>"
+    },
+    {
+      "id": "paper-54",
+      "citation_html": "<p class=\"citation\"><strong>Mingming Li*</strong>, Yuan Tang, and Keyan Jin. 2024. “<a href=\"https://doi.org/10.1371/journal.pone.0299355\">Labor market segmentation and the gender wage gap: Evidence from China.</a>”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status published\">Published</span> <em>PLOS ONE</em> 19(3), e0299355. </p>",
+      "summary_html": "<details class=\"paper-summary\"><summary>Research summary</summary><p>The public sector had the smallest gender wage gap in urban China in both 2004 and 2013. By 2013, the private sector had the largest gap. Low-paid workers faced gender pay gaps in all three sectors studied, while highly paid private-sector workers also faced a pronounced gap.</p>\n<p class=\"draft-request\"><a href=\"https://doi.org/10.1371/journal.pone.0299355\">Read published article</a></p></details>"
+    },
+    {
+      "id": "paper-55",
+      "citation_html": "<p class=\"citation\"><strong>Mingming Li*</strong> and Fumei Zhang. 2023. “<a href=\"https://doi.org/10.1080/1331677x.2022.2106276\">The wage structure and gap between public and private sectors: an empirical study in urban China.</a>”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status published\">Published</span> <em>Economic Research-Ekonomska Istraživanja</em> 36(2), 2106276. </p>",
+      "summary_html": ""
+    },
+    {
+      "id": "paper-56",
+      "citation_html": "<p class=\"citation\"><strong>Mingming Li*</strong>, Chunlu Tu, and Fumei Zhang. 2022. “<a href=\"https://doi.org/10.3389/fenrg.2022.940637\">Wage Gaps in Energy Industry: The Role of Sector.</a>”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status published\">Published</span> <em>Frontiers in Energy Research</em> 10, 940637. </p>",
+      "summary_html": ""
+    },
+    {
+      "id": "paper-57",
+      "citation_html": "<p class=\"citation\"><strong>Mingming Li*</strong> and Jiayun Wang. 2021. “<a href=\"https://doi.org/10.1371/journal.pone.0259843\">Influence of UTCP on the employment of female workers and the supply of labor force.</a>”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status published\">Published</span> <em>PLOS ONE</em> 16(11), e0259843. </p>",
+      "summary_html": ""
+    },
+    {
+      "id": "paper-73",
+      "citation_html": "<p class=\"citation\">Jun Cheng, Jingcheng Wang*, and <strong>Mingming Li</strong>. “Algorithmic Career Pathing and Employee Retention: Career Cognitions as Anchors, Internal Mobility as a Double-Edged Signal.”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status\">Under external review</span> <em>Human Resource Management Journal</em>.</p>",
+      "summary_html": "<details class=\"paper-summary\"><summary>Research summary</summary><p>Two studies in China’s digital platform sector examine how employees respond to algorithmic career guidance. Employees who saw a clearer path for growth and had a stronger sense of their professional identity reported less intention to leave. Among employees with similar career perceptions, those whose internal mobility was recognized reported greater intention to leave.</p>\n<p class=\"draft-request\"><a href=\"mailto:Mingming.Li@uibk.ac.at?subject=Draft%20request%3A%20Algorithmic%20Career%20Pathing%20and%20Employee%20Retention%3A%20Career%20Cognitions%20as%20Anchors%2C%20Internal%20Mobility%20as%20a%20Double-Edged%20Signal\">Draft available upon request</a></p></details>"
+    },
+    {
+      "id": "chapter-1",
+      "citation_html": "<p class=\"citation\"><strong>Mingming Li</strong> and Xinxin Ma. “Employment Protection and Within-Couple Wage Inequality in China.” In <em>Female Employment and Gender Inequality: Comparative Evidence from East Asia</em>, edited by Xinxin Ma and Yang Du. Springer.</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status\">Invited chapter in preparation</span> Volume under contract; publication expected in June 2027.</p>",
+      "summary_html": ""
+    },
+    {
+      "id": "paper-43",
+      "citation_html": "<p class=\"citation\">Jiangbo Li, Jun Cheng*, and <strong>Mingming Li</strong>. 2026. “<a href=\"https://doi.org/10.1111/fare.70346\">Educational Authority in Digitally Mediated Filipino Transnational Families: Smartphones, Parenting, and Children's Learning Across Households.</a>”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status published\">Published</span> <em>Family Relations</em>. Advance online publication. </p>",
+      "summary_html": ""
+    },
+    {
+      "id": "paper-69",
+      "citation_html": "<p class=\"citation\"><strong>Mingming Li</strong>, Nuo Xu, and Yue Liang*. 2026. “<a href=\"https://doi.org/10.1007/s12124-026-09987-y\">Social Reality as a Phenomenological Construct: Understanding Intersubjectivity through the Lens of Shared Meaning.</a>”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status published\">Published</span> <em>Integrative Psychological and Behavioral Science</em> 60(1), 17. </p>",
+      "summary_html": ""
+    },
+    {
+      "id": "paper-70",
+      "citation_html": "<p class=\"citation\">Nasi Wang and <strong>Mingming Li*</strong>. 2026. “<a href=\"https://doi.org/10.1080/14703297.2024.2432429\">Teachers’ perceptions of the risks and benefits of AI in higher education: A case study of ERNIE Bot.</a>”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status published\">Published</span> <em>Innovations in Education and Teaching International</em> 63(1), 318–330. </p>",
+      "summary_html": ""
+    },
+    {
+      "id": "paper-71",
+      "citation_html": "<p class=\"citation\">Xiaolong Shen, Jiangbo Li, <strong>Mingming Li</strong>, and Amir Karimi*. 2025. “<a href=\"https://doi.org/10.1111/ejed.70256\">A 29-Year (1994–2023) Bibliometrics Analysis of Usage of the Gamification in History Education.</a>”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status published\">Published</span> <em>European Journal of Education</em> 60(4), e70256. </p>",
+      "summary_html": ""
+    },
+    {
+      "id": "paper-72",
+      "citation_html": "<p class=\"citation\"><strong>Mingming Li*</strong> and Xinxin Xu. 2022. “<a href=\"https://doi.org/10.3389/fpsyg.2022.883317\">Fertility Intentions for a Second Child and Their Influencing Factors in Contemporary China.</a>”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status published\">Published</span> <em>Frontiers in Psychology</em> 13, 883317. </p>",
+      "summary_html": ""
+    },
+    {
+      "id": "paper-44",
+      "citation_html": "<p class=\"citation\">Zheng Lu*, Wei Li, <strong>Mingming Li</strong>, and Yixuan Chen. 2019. “<a href=\"https://doi.org/10.1111/imig.12464\">Destination China: International Students in Chengdu.</a>”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status published\">Published</span> <em>International Migration</em> 57(3), 354–372. </p>",
+      "summary_html": ""
+    },
+    {
+      "id": "paper-74",
+      "citation_html": "<p class=\"citation\"><strong>Mingming Li</strong>. “Religious importance and belief in university priority for boys show opposing relationships with gender segregation across fields.”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status\">Work in progress</span></p>",
+      "summary_html": ""
+    },
+    {
+      "id": "paper-41",
+      "citation_html": "<p class=\"citation\"><strong>Mingming Li*</strong>, Wilfred Uunk, and Pia Blossfeld. “The Rise of College–College Marriage in China: Educational Composition and Sorting by Own and Parental Education.”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status\">Work in progress</span></p>",
+      "summary_html": "<details class=\"paper-summary\"><summary>Research summary</summary><p>Chinese census and family panel data reveal distinct changes in educational and family-origin matching between spouses. Among couples with wives aged 27–29, rising college attainment accounted for about 93% of the 1990–2010 increase in college–college unions, while the relative college boundary weakened. Family panel estimates also suggest increasing resemblance in spouses’ parental education, with the strength of this trend varying across specifications. The study distinguishes changes in partner availability from educational and family-origin sorting, clarifying why more college–college couples need not signal stronger social closure.</p>\n<p class=\"draft-request\"><a href=\"mailto:Mingming.Li@uibk.ac.at?subject=Draft%20request%3A%20The%20Rise%20of%20College%E2%80%93College%20Marriage%20in%20China%3A%20Educational%20Composition%20and%20Sorting%20by%20Own%20and%20Parental%20Education\">Email about this project</a></p></details>"
+    },
+    {
+      "id": "paper-42",
+      "citation_html": "<p class=\"citation\">Lukas Arnold, Lukas Engelberger, Jonas Kamp, Liron Kol, Laura-Sophia Koller, <strong>Mingming Li*</strong>, and Wilfred Uunk*. “Higher Education Lowers Science Skepticism, but Not When Status Is Inconsistent.”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status\">Work in progress</span></p>",
+      "summary_html": "<details class=\"paper-summary\"><summary>Research summary</summary><p>European Social Survey data from 29 countries show that higher education is associated with less suspicion that scientists manipulate or conceal evidence. Among men, this association is weaker at lower household incomes. The study links skepticism about scientific conduct to the economic circumstances accompanying educational credentials, showing how education’s association with public confidence in scientists varies across social positions.</p>\n<p class=\"draft-request\"><a href=\"mailto:Mingming.Li@uibk.ac.at?subject=Draft%20request%3A%20Higher%20Education%20Lowers%20Science%20Skepticism%2C%20but%20Not%20When%20Status%20Is%20Inconsistent\">Email about this project</a></p></details>"
+    },
+    {
+      "id": "paper-59",
+      "citation_html": "<p class=\"citation\">Chengying Yang, <strong>Mingming Li*</strong>, and Dianyi Zhou. 2024. “<a href=\"https://doi.org/10.1016/j.energy.2024.131894\">Energy assessment in rural regions of China with various scenarios: Historical–to–futuristic.</a>”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status published\">Published</span> <em>Energy</em> 302, 131894. </p>",
+      "summary_html": ""
+    },
+    {
+      "id": "paper-60",
+      "citation_html": "<p class=\"citation\"><strong>Mingming Li</strong>, Marko Milojevic, and Dmitry Gura*. 2024. “<a href=\"https://doi.org/10.1007/s10668-023-03526-0\">Development of methodology for evaluating sustainable rural development.</a>”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status published\">Published</span> <em>Environment, Development and Sustainability</em> 26(8), 21237–21257. </p>",
+      "summary_html": ""
+    },
+    {
+      "id": "paper-61",
+      "citation_html": "<p class=\"citation\">Xinyun Hu, Yanling Jiang, Pengfei Guo*, and <strong>Mingming Li</strong>. 2024. “<a href=\"https://doi.org/10.1016/j.heliyon.2024.e24638\">How does China's big data policy affect the digital economy of cities? Evidence from national big data comprehensive pilot zones.</a>”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status published\">Published</span> <em>Heliyon</em> 10(2), e24638. </p>",
+      "summary_html": ""
+    },
+    {
+      "id": "paper-62",
+      "citation_html": "<p class=\"citation\"><strong>Mingming Li*</strong>, Eugeny Kolpak, Pavel Zhukov, Gurgen Gukasyan, and Patricio Federico Lewis Zuñiga. 2023. “<a href=\"https://doi.org/10.15244/pjoes/163564\">China’s Current Energy Policy: Dependencies and Contradictions.</a>”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status published\">Published</span> <em>Polish Journal of Environmental Studies</em> 32(4), 3663–3672. </p>",
+      "summary_html": ""
+    },
+    {
+      "id": "paper-63",
+      "citation_html": "<p class=\"citation\">Pengfei Guo*, Xinyun Hu*, Shikuan Zhao, and <strong>Mingming Li</strong>. 2023. “<a href=\"https://doi.org/10.1080/1331677x.2022.2142632\">The growth impact of infrastructure capital investment: the role of regional innovation capacity—evidence from China.</a>”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status published\">Published</span> <em>Economic Research-Ekonomska Istraživanja</em> 36(2), 2142632. </p>",
+      "summary_html": ""
+    },
+    {
+      "id": "paper-64",
+      "citation_html": "<p class=\"citation\">Fang Su, <strong>Mingming Li*</strong>, A. Shanthini, and R. Parthasarathy. 2021. “<a href=\"https://doi.org/10.1016/j.eiar.2020.106507\">Systematic effective modeling and geospatial information framework for environmental issues in urban areas.</a>”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status published\">Published</span> <em>Environmental Impact Assessment Review</em> 86, 106507. </p>",
+      "summary_html": ""
+    },
+    {
+      "id": "paper-65",
+      "citation_html": "<p class=\"citation\">Xinyun Hu and <strong>Mingming Li*</strong>. 2020. “<a href=\"https://doi.org/10.1371/journal.pone.0239872\">Ecopolitical discourse: Authoritarianism or democracy? — Evidence from China.</a>”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status published\">Published</span> <em>PLOS ONE</em> 15(10), e0239872. </p>",
+      "summary_html": ""
+    },
+    {
+      "id": "paper-66",
+      "citation_html": "<p class=\"citation\">Zhigao Luo*, Xinyun Hu, <strong>Mingming Li</strong>, Jirui Yang, and Chuanhao Wen. 2019. “<a href=\"https://doi.org/10.3390/su11246938\">Centralization or Decentralization of Environmental Governance—Evidence from China.</a>”</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status published\">Published</span> <em>Sustainability</em> 11(24), 6938. </p>",
+      "summary_html": ""
+    }
+  ]
+}

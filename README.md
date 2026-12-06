@@ -4,33 +4,48 @@ Static academic website at https://xlmmk.com/, published with GitHub Pages from 
 
 ## Pages
 
-- `index.html` — profile, selected research, and education
-- `research.html` — research agenda, experience, and academic service
-- `publications.html` — papers organized by theme, with explicit publication and review statuses
-- `project.html` — funding periods and current or completed contributions
+- `index.html` — profile, recent news, twelve selected papers, and education
+- `research.html` — three research areas, methods, experience, and selected academic service
+- `publications.html` — complete papers grouped by publication status, with a separate book chapter section
+- `project.html` — research funding, doctoral research, and selected fellowships
 - `teaching.html` — teaching assistant experience
 - `workshops.html` — conference and seminar presentations
 - `contact.html` — professional contact details
-- `cv.html` — CV landing page linked from every navigation bar
-- `Mingming_Li_CV.pdf` — current downloadable CV
-- `Li_CV.pdf` — identical compatibility copy for older external links
+- `cv.html` — CV landing page
+- `Mingming_Li_CV.pdf` and `Li_CV.pdf` — identical current CV downloads
 
-## Updating
+## Shared paper data
 
-Keep paper titles, author order, dates, and statuses aligned with the current CV. Update both PDF files to the same version and refresh the CV query version and footer date on every page. Keep formal degree names and use individual contribution dates for project roles. Published articles and manuscripts remain grouped by topic, with a visible status on every entry.
+Edit `papers.json` for paper titles, authors, journal details, statuses, links, summaries, and presentation order. Each record contains the public citation, metadata, and optional summary HTML. Preserve the stable paper IDs. Only public content belongs in this file or repository.
 
-Preview locally with `python3 -m http.server 8765`, then check desktop and phone widths, navigation, DOI links, research summaries, and the PDF download before publishing.
+Run the standard-library Python generator after changing paper data:
 
-## Paper presentation
+```sh
+python3 scripts/build_papers.py
+python3 scripts/build_papers.py --check
+```
 
-Within each theme, use a curated order based primarily on closeness to the gender, STEM, stratification, and work research agenda, then on the journal’s standing in the relevant field. Keep a single list per theme, with no status-based subgroups or automatic sorting by review stage. This presentation order is an editorial choice, not a formal journal ranking. Apply the same priorities to selected and related papers on the other pages. Keep the user-confirmed detailed status labels and journal names. Published articles link through their titles to their DOI on `publications.html`. Summary pages use plain paper titles and an explicit All papers link. Unpublished manuscripts have no public PDF; source-backed summaries and email draft requests appear on the papers page. Keep manuscript files and private source materials outside this public repository.
+The generator replaces only the marked paper blocks in `index.html` and `publications.html`. Both pages remain complete static HTML without JavaScript. Do not edit the generated blocks directly. Homepage titles are plain text; published titles on Publications link to their DOI. Both pages use the same detailed status and summary. Research and Projects contain substantive descriptions and paper titles, without repeating review statuses.
 
-## Homepage selection
+## Presentation agreed on December 6, 2026
 
-Feature seven papers on STEM education, four on platform work, and four on labor market segmentation, in that section order. STEM order: AJS, forthcoming BJSE, published Sex Roles, Social Science Research, ESR, Psychological Science, and the HSSC assets manuscript. Platform order: WES, Sex Roles revision, published HSSC, Acta Psychologica. Labor-market order: RSSM, Labour Economics, SAGE Open, PLOS ONE. Each selected paper has a collapsed Research summary that opens directly on the homepage, using the same summary and detailed status as the papers page. Published papers have a Read published article link inside the summary; manuscripts retain their email draft-request links. Keep Research and Projects focused on substantive descriptions and paper titles, without repeating publication statuses. Publications follows the current CV within the two main themes; energy and other research remain under Additional Research. Other papers remain available on the complete publications page.
+The homepage features eight papers on economic resources, gender, and education, followed by four on gender, work, and labor markets. The education order is AJS, forthcoming BJSE, published Sex Roles, Social Science Research, ESR, Psychological Science, the HSSC assets manuscript, and the housing institutions study. The work order is WES, Sex Roles revision, RSSM, and the published HSSC gig-economy article. Summaries remain collapsed and open directly on the homepage.
 
-List book chapters in a separate section on Publications. For the invited Springer chapter, distinguish the chapter's preparation status from the volume's signed contract and expected publication in June 2027. Do not label the chapter as published or in press.
+Publications follows the December 6 CV in these sections:
 
-Write paper summaries as fluent paragraphs of three or four sentences that combine the research question, central findings, and contribution. Verify results against the corresponding manuscript or published article, keep observational and qualitative claims precise, and synchronize the wording across the homepage and publications page. Avoid separate Results or Contribution labels inside summaries.
+1. Published and Accepted Journal Articles, with Sociology, Inequality, Education and Work and Other Interdisciplinary Research subgroups.
+2. Manuscripts under Review and Revision, with Revision and Resubmission and Submitted or Under Review subgroups.
+3. Work in Progress.
+4. Book Chapters.
 
-All listed unpublished projects have source-backed summaries. Work-in-progress entries use Email about this project links; manuscripts under review use draft-request links. Keep the temporarily removed BMC Psychology manuscript off the website publication list unless the author asks to restore it.
+Keep the author-confirmed detailed status labels and journal names. Preserve a clear distinction between the invited chapter in preparation and the volume under contract, with expected publication in June 2027. Do not restore the removed BMC Psychology manuscript without the author's instruction. BMC Psychology may still appear in the reviewer service list.
+
+Keep paper summaries focused on the research question, findings, and contribution. Verify new claims against the source paper. Unpublished papers have no public PDF and retain email request links. Conference entries contain dates, event, location, and presentation title, without added summaries.
+
+## Updating and checking
+
+Align facts with the latest CV while retaining useful web detail. Distinguish the FWF project period (10/2023–09/2027) from the author's research appointment (10/2023–09/2026). Keep EPoS projects, led by Mingming Li, ahead of the FWF project. Limit homepage news to three current items.
+
+Update both PDF files to the same exported CV and refresh the CV query version and actual update date. Keep the Word source, unpublished manuscripts, private proposals, backups, and render images outside this public repository.
+
+Preview locally with `python3 -m http.server 8765`. Check the generated pages, navigation and fragment links, summaries, responsive layout, and PDF downloads before publishing. Preserve the existing GitHub Pages hosting and custom domain.

@@ -1,0 +1,96 @@
+#!/usr/bin/env python3
+"""Render the two static paper lists from their shared, public data file."""
+
+import argparse
+import html
+import json
+from pathlib import Path
+import re
+
+ROOT = Path(__file__).resolve().parents[1]
+START = '<!-- BEGIN GENERATED PAPERS -->'
+END = '<!-- END GENERATED PAPERS -->'
+
+
+def render_entry(record, homepage=False):
+    citation = record['citation_html']
+    if homepage:
+        citation = re.sub(r'</?a\b[^>]*>', '', citation)
+    parts = [f'<li id="{record["id"]}">', citation, record['meta_html']]
+    if record.get('summary_html'):
+        parts.append(record['summary_html'])
+    return '\n'.join(parts + ['</li>'])
+
+
+def render_list(ids, records, labelledby=None):
+    label = f' aria-labelledby="{labelledby}"' if labelledby else ''
+    return '\n'.join([f'<ol class="publication-list"{label}>',
+                      *(render_entry(records[i], homepage=labelledby is not None) for i in ids),
+                      '</ol>'])
+
+
+def render_home(data, records):
+    out = ['<section id="selected-research">', '<h2>Selected Research</h2>',
+           '<p class="note manuscript-note">Manuscript drafts are available <a href="mailto:Mingming.Li@uibk.ac.at">by email</a>.</p>']
+    for group in data['homepage_groups']:
+        for alias in group.get('aliases', []):
+            out.append(f'<span id="{alias}" aria-hidden="true"></span>')
+        out.append(f'<h3 id="{group["id"]}">{html.escape(group["title"])}</h3>')
+        out.append(render_list(group['papers'], records, group['id']))
+    out.extend(['<p class="note">* Corresponding author.</p>',
+                '<p class="all-papers"><a href="publications.html">All papers</a></p>', '</section>'])
+    return '\n'.join(out)
+
+
+def render_publications(data, records):
+    out = ['<nav class="section-links" aria-label="Publication sections">']
+    for section in data['publication_sections']:
+        out.append(f'<a href="#{section["id"]}">{html.escape(section["nav_title"])}</a>')
+    out.extend(['</nav>', '<p class="note">* Corresponding author.</p>'])
+    for section in data['publication_sections']:
+        out.append(f'<section id="{section["id"]}">')
+        for alias in section.get('aliases', []):
+            out.append(f'<span id="{alias}" aria-hidden="true"></span>')
+        out.append(f'<h2>{html.escape(section["title"])}</h2>')
+        for group in section['groups']:
+            for alias in group.get('aliases', []):
+                out.append(f'<span id="{alias}" aria-hidden="true"></span>')
+            if group.get('title'):
+                out.append(f'<h3 class="publication-group-title">{html.escape(group["title"])}</h3>')
+            out.append(render_list(group['papers'], records))
+        out.append('</section>')
+    return '\n'.join(out)
+
+
+def build(check=False):
+    data = json.loads((ROOT / 'papers.json').read_text())
+    records = {record['id']: record for record in data['papers']}
+    if len(records) != len(data['papers']):
+        raise ValueError('Duplicate paper IDs in papers.json')
+    listed = [i for section in data['publication_sections'] for group in section['groups'] for i in group['papers']]
+    selected = [i for group in data['homepage_groups'] for i in group['papers']]
+    if len(listed) != len(set(listed)) or set(listed) != set(records):
+        raise ValueError('Each paper must appear exactly once in Publications')
+    if len(selected) != len(set(selected)) or not set(selected).issubset(records):
+        raise ValueError('Invalid homepage selection')
+    for name, body in [('index.html', render_home(data, records)),
+                       ('publications.html', render_publications(data, records))]:
+        path = ROOT / name
+        current = path.read_text()
+        if current.count(START) != 1 or current.count(END) != 1:
+            raise ValueError(f'Missing or duplicate generation markers in {name}')
+        before, tail = current.split(START)
+        _, after = tail.split(END)
+        updated = before + START + '\n' + body + '\n' + END + after
+        if check:
+            if current != updated:
+                raise SystemExit(f'{name} is stale; run python3 scripts/build_papers.py')
+        else:
+            path.write_text(updated)
+    print(f'{len(records)} records; {len(selected)} selected papers; generated pages {"verified" if check else "updated"}.')
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check', action='store_true')
+    build(parser.parse_args().check)
