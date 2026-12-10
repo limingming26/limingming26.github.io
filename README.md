@@ -44,6 +44,8 @@ Keep paper summaries focused on the research question, findings, and contributio
 
 ## Updating and checking
 
+The December 10 synchronization uses the latest December 7 Word CV. The Doctoral Scholarship runs from 12/2026 to 03/2027. Research experience uses Centre for Economic and Regional Studies (KRTK), Institute of Economics, and PI Ágnes Szabó-Morvai. Both downloadable PDFs must reflect these details.
+
 Align facts with the latest CV while retaining useful web detail. Distinguish the FWF project period (10/2023–09/2027) from the author's research appointment (10/2023–09/2026). Keep EPoS projects, led by Mingming Li, ahead of the FWF project. Limit homepage news to three current items.
 
 Update both PDF files to the same exported CV and refresh the CV query version and actual update date. Keep the Word source, unpublished manuscripts, private proposals, backups, and render images outside this public repository.
