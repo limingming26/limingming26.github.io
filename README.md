@@ -5,7 +5,7 @@ Static academic website at https://xlmmk.com/, published with GitHub Pages from 
 ## Pages
 
 - `index.html` — profile, recent news, twelve selected papers, and education
-- `research.html` — three research areas, methods, experience, and selected academic service
+- `research.html` — three research areas, methods, experience, and academic service
 - `publications.html` — complete papers grouped by publication status, with a separate book chapter section
 - `project.html` — research funding, doctoral research, and selected fellowships
 - `teaching.html` — teaching assistant experience
@@ -44,7 +44,7 @@ Keep paper summaries focused on the research question, findings, and contributio
 
 ## Updating and checking
 
-The December 10 synchronization uses the latest December 7 Word CV. The Doctoral Scholarship runs from 12/2026 to 03/2027. Research experience uses Centre for Economic and Regional Studies (KRTK), Institute of Economics, and PI Ágnes Szabó-Morvai. Both downloadable PDFs must reflect these details.
+Use the latest Word CV as the source for the complete list of journals reviewed. Keep the names and order on `research.html` consistent with the CV. The Doctoral Scholarship runs from 12/2026 to 03/2027. Research experience uses Centre for Economic and Regional Studies (KRTK), Institute of Economics, and PI Ágnes Szabó-Morvai. Both downloadable PDFs must reflect these details.
 
 Align facts with the latest CV while retaining useful web detail. Distinguish the FWF project period (10/2023–09/2027) from the author's research appointment (10/2023–09/2026). Keep EPoS projects, led by Mingming Li, ahead of the FWF project. Limit homepage news to three current items.
 
