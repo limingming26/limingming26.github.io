@@ -12,11 +12,25 @@ START = '<!-- BEGIN GENERATED PAPERS -->'
 END = '<!-- END GENERATED PAPERS -->'
 
 
+def render_metadata(record):
+    """Keep the visible DOI in sync with the citation, including on the homepage."""
+    meta = record['meta_html']
+    match = re.search(r'href="https://doi\.org/(10\.[^"]+)"', record['citation_html'])
+    if match:
+        doi = html.escape(match.group(1))
+        label = f'<a class="paper-doi" href="https://doi.org/{doi}">doi.org/{doi}</a>'
+    elif record.get('pending_doi'):
+        label = f'<span class="paper-doi">doi.org/{html.escape(record["pending_doi"])}</span>'
+    else:
+        return meta
+    return meta.removesuffix('</p>').rstrip() + ' ' + label + '</p>'
+
+
 def render_entry(record, homepage=False):
     citation = record['citation_html']
     if homepage:
         citation = re.sub(r'</?a\b[^>]*>', '', citation)
-    parts = [f'<li id="{record["id"]}">', citation, record['meta_html']]
+    parts = [f'<li id="{record["id"]}">', citation, render_metadata(record)]
     if record.get('summary_html'):
         parts.append(record['summary_html'])
     return '\n'.join(parts + ['</li>'])

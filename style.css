@@ -493,6 +493,7 @@ a:focus-visible, summary:focus-visible {
 
 .citation {
     margin-bottom: 7px;
+    text-wrap: pretty;
 }
 
 .citation a {
@@ -505,6 +506,22 @@ a:focus-visible, summary:focus-visible {
     color: var(--muted);
     font-size: 0.92rem;
     line-height: 1.6;
+}
+
+.publication-list .paper-doi {
+    display: inline-block;
+    max-width: 100%;
+    margin-inline-start: 0.55em;
+    word-break: normal;
+    overflow-wrap: anywhere;
+    font-size: 0.95em;
+}
+
+@media screen and (max-width: 820px) {
+    .publication-list .paper-doi {
+        display: block;
+        margin: 3px 0 0;
+    }
 }
 
 .paper-status {
@@ -566,9 +583,13 @@ a:focus-visible, summary:focus-visible {
 }
 
 .publication-group-title {
-    margin: 30px 0 8px;
-    color: var(--muted);
-    font-size: 1rem;
+    margin: 30px 0 0;
+    padding-bottom: 9px;
+    border-bottom: 1px solid var(--line);
+    color: var(--accent-strong);
+    font-size: 1.125rem;
+    line-height: 1.35;
+    text-wrap: balance;
 }
 
 .all-papers {

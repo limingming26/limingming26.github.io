@@ -27,13 +27,15 @@ python3 scripts/build_papers.py --check
 
 The generator replaces only the marked paper blocks in `index.html` and `publications.html`. Both pages remain complete static HTML without JavaScript. Do not edit the generated blocks directly. Homepage titles are plain text; published titles on Publications link to their DOI. Both pages use the same detailed status and summary. Research and Projects contain substantive descriptions and paper titles, without repeating review statuses.
 
+The generator displays each article DOI as `doi.org/…` using the DOI link in the title. For an assigned DOI that does not resolve yet, use `pending_doi` with the bare identifier to display it as text. Once it resolves, link the title and remove `pending_doi`.
+
 ## Presentation as of December 16, 2026
 
 The homepage features eight papers on economic resources, gender, and education, followed by four on gender, work, and labor markets. The education order is BJSE in press, published Sex Roles, AJS, Social Science Research, ESR, Psychological Science, the HSSC assets manuscript, and the housing institutions study. The work order is the conditionally accepted Sex Roles manuscript, WES, RSSM, and the published HSSC gig-economy article. Summaries remain collapsed and open directly on the homepage.
 
 Publications follows the December 16 CV in these sections:
 
-1. Published and Accepted Journal Articles, with Sociology, Inequality, Education and Work and Other Interdisciplinary Research subgroups.
+1. Published and Accepted Journal Articles, grouped by Education and Family (6), Work and Labor Market Inequality (7), and Other Interdisciplinary Research (9).
 2. Journal Manuscripts, with separate groups for Conditional Acceptance, Revision and Resubmission, and Submitted or Under Review.
 3. Work in Progress.
 4. Book Chapters.

@@ -38,21 +38,32 @@
       ],
       "groups": [
         {
-          "title": "Sociology, Inequality, Education and Work",
+          "title": "Education and Family",
+          "aliases": [
+            "education-and-family"
+          ],
           "papers": [
             "paper-38",
             "paper-35",
             "paper-43",
             "paper-70",
+            "paper-72",
+            "paper-44"
+          ]
+        },
+        {
+          "title": "Work and Labor Market Inequality",
+          "aliases": [
+            "work-and-labor-market-inequality"
+          ],
+          "papers": [
             "paper-48",
             "paper-53",
             "paper-49",
             "paper-54",
             "paper-55",
-            "paper-72",
             "paper-56",
-            "paper-57",
-            "paper-44"
+            "paper-57"
           ]
         },
         {
@@ -150,7 +161,8 @@
     {
       "id": "paper-38",
       "citation_html": "<p class=\"citation\"><strong>Mingming Li*</strong> and Wilfred Uunk. “Gender and the Realisation of STEM Credentials in Urban China.”</p>",
-      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status\">In press</span> <em>British Journal of Sociology of Education</em>. DOI 10.1080/01425692.2026.2770569</p>",
+      "meta_html": "<p class=\"paper-meta\"><span class=\"paper-status\">In press</span> <em>British Journal of Sociology of Education</em>.</p>",
+      "pending_doi": "10.1080/01425692.2026.2770569",
       "summary_html": "<details class=\"paper-summary\"><summary>Research summary</summary><p>Among urban STEM graduates in China, women and men appear equally likely to hold jobs matching their degrees when fields are pooled. Within broad fields, employed women are about nine percentage points less likely to have a match; women’s concentration in medicine masks this disadvantage in aggregate comparisons. Women are also more often outside paid work as homemakers, particularly when they have young children. The study shows how inequality in the use of STEM credentials can be overlooked unless field composition and care-related non-employment are examined.</p>\n<p class=\"draft-request\"><a href=\"mailto:Mingming.Li@uibk.ac.at?subject=Draft%20request%3A%20Gender%20and%20the%20Realisation%20of%20STEM%20Credentials%20in%20Urban%20China\">Draft available upon request</a></p></details>"
     },
     {
