@@ -142,6 +142,7 @@ h3 {
     margin: 0;
     line-height: 1.2;
     letter-spacing: 0;
+    text-wrap: balance;
 }
 
 h1 {
@@ -162,6 +163,7 @@ h3 {
 
 p {
     margin: 0 0 14px;
+    text-wrap: pretty;
 }
 
 .lead {
@@ -213,6 +215,7 @@ p {
     margin: 0;
     padding: 0;
     list-style: none;
+    text-wrap: pretty;
 }
 
 .clean-list li + li {
@@ -275,7 +278,6 @@ p {
 .manuscript-note {
     margin-bottom: 24px;
     line-height: 1.6;
-    text-wrap: pretty;
 }
 
 .timeline {
@@ -443,16 +445,13 @@ html {
     scroll-padding-top: 24px;
 }
 
-h1, h2, h3 {
-    text-wrap: balance;
-}
-
-.hero-copy .lead {
-    margin-top: 18px;
-}
-
+.hero-copy .lead,
 .page-intro .lead {
     margin-top: 18px;
+}
+
+.quick-links + .note {
+    margin-top: 12px;
 }
 
 .skip-link {
@@ -478,6 +477,9 @@ a:focus-visible, summary:focus-visible {
     display: flex;
     flex-wrap: wrap;
     gap: 12px 24px;
+}
+
+.page-intro + .section-links {
     margin: -24px 0 24px;
 }
 
@@ -493,7 +495,23 @@ a:focus-visible, summary:focus-visible {
 
 .citation {
     margin-bottom: 7px;
-    text-wrap: pretty;
+}
+
+/* Balance short blocks at their current width without forcing line breaks. */
+.eyebrow,
+.lead,
+.project-card > p,
+.timeline p,
+.citation,
+.research-links li {
+    text-wrap: balance;
+}
+
+/* Long About paragraphs need normal line lengths on phones. */
+@media screen and (min-width: 700px) {
+    .section-grid article p {
+        text-wrap: balance;
+    }
 }
 
 .citation a {
@@ -589,7 +607,6 @@ a:focus-visible, summary:focus-visible {
     color: var(--accent-strong);
     font-size: 1.125rem;
     line-height: 1.35;
-    text-wrap: balance;
 }
 
 .all-papers {

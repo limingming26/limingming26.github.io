@@ -46,6 +46,10 @@ Keep the author-confirmed detailed status labels and journal names. Preserve a c
 
 Keep paper summaries focused on the research question, findings, and contribution. Verify new claims against the source paper. Unpublished papers have no public PDF and retain email request links. Conference entries contain dates, event, location, and presentation title, without added summaries.
 
+Use the month of the talk (MM/YYYY) in conference listings, news, and the CV. Sort talks by the actual presentation date, newest first. Follow the title slide when it differs from the preliminary program or the later journal article. The NEPS, LIfBi, and Trento titles have been checked against the slides.
+
+Use title case for page and section headings, sentence case for controls, and the original capitalization for formal titles. Keep dates in prose and page footers in words. Use the shared stylesheet for line wrapping so long titles adapt to different screen widths.
+
 ## Updating and checking
 
 Use the latest Word CV as the source for the complete list of journals reviewed. Keep the names and order on `research.html` consistent with the CV. The Doctoral Scholarship runs from 12/2026 to 03/2027. Research experience uses Centre for Economic and Regional Studies (KRTK), Institute of Economics, and PI Ágnes Szabó-Morvai. Both downloadable PDFs must reflect these details.
