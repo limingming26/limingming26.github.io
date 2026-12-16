@@ -29,12 +29,12 @@ The generator replaces only the marked paper blocks in `index.html` and `publica
 
 ## Presentation as of December 16, 2026
 
-The homepage features eight papers on economic resources, gender, and education, followed by four on gender, work, and labor markets. The education order is BJSE in press, published Sex Roles, AJS, Social Science Research, ESR, Psychological Science, the HSSC assets manuscript, and the housing institutions study. The work order is Sex Roles revision, WES, RSSM, and the published HSSC gig-economy article. Summaries remain collapsed and open directly on the homepage.
+The homepage features eight papers on economic resources, gender, and education, followed by four on gender, work, and labor markets. The education order is BJSE in press, published Sex Roles, AJS, Social Science Research, ESR, Psychological Science, the HSSC assets manuscript, and the housing institutions study. The work order is the conditionally accepted Sex Roles manuscript, WES, RSSM, and the published HSSC gig-economy article. Summaries remain collapsed and open directly on the homepage.
 
 Publications follows the December 16 CV in these sections:
 
 1. Published and Accepted Journal Articles, with Sociology, Inequality, Education and Work and Other Interdisciplinary Research subgroups.
-2. Manuscripts under Review and Revision, with Revision and Resubmission and Submitted or Under Review subgroups.
+2. Journal Manuscripts, with separate groups for Conditional Acceptance, Revision and Resubmission, and Submitted or Under Review.
 3. Work in Progress.
 4. Book Chapters.
 
