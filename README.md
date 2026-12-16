@@ -27,11 +27,11 @@ python3 scripts/build_papers.py --check
 
 The generator replaces only the marked paper blocks in `index.html` and `publications.html`. Both pages remain complete static HTML without JavaScript. Do not edit the generated blocks directly. Homepage titles are plain text; published titles on Publications link to their DOI. Both pages use the same detailed status and summary. Research and Projects contain substantive descriptions and paper titles, without repeating review statuses.
 
-## Presentation agreed on December 6, 2026
+## Presentation as of December 16, 2026
 
-The homepage features eight papers on economic resources, gender, and education, followed by four on gender, work, and labor markets. The education order is forthcoming BJSE, published Sex Roles, AJS, Social Science Research, ESR, Psychological Science, the HSSC assets manuscript, and the housing institutions study. The work order is WES, Sex Roles revision, RSSM, and the published HSSC gig-economy article. Summaries remain collapsed and open directly on the homepage.
+The homepage features eight papers on economic resources, gender, and education, followed by four on gender, work, and labor markets. The education order is BJSE in press, published Sex Roles, AJS, Social Science Research, ESR, Psychological Science, the HSSC assets manuscript, and the housing institutions study. The work order is Sex Roles revision, WES, RSSM, and the published HSSC gig-economy article. Summaries remain collapsed and open directly on the homepage.
 
-Publications follows the December 6 CV in these sections:
+Publications follows the December 16 CV in these sections:
 
 1. Published and Accepted Journal Articles, with Sociology, Inequality, Education and Work and Other Interdisciplinary Research subgroups.
 2. Manuscripts under Review and Revision, with Revision and Resubmission and Submitted or Under Review subgroups.
