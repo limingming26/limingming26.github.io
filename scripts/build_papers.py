@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render the two static paper lists from their shared, public data file."""
+"""Render publication lists and related-paper links from the shared paper records."""
 
 import argparse
 import html
@@ -10,6 +10,19 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 START = '<!-- BEGIN GENERATED PAPERS -->'
 END = '<!-- END GENERATED PAPERS -->'
+RELATED_LIST = re.compile(
+    r'(<ul class="research-links" data-group="([a-z0-9-]+)">).*?</ul>', re.DOTALL
+)
+
+
+def related_link(record):
+    """Keep the original title and punctuation, without the citation's final period."""
+    citation = html.unescape(re.sub(r'<[^>]+>', '', record['citation_html']))
+    match = re.search(r'“(.+)”', citation)
+    if not match:
+        raise ValueError(f'Missing quoted title for {record["id"]}')
+    title = html.escape(match.group(1).removesuffix('.'), quote=False)
+    return f'<li><a href="publications.html#{record["id"]}">{title}</a></li>'
 
 
 def render_metadata(record):
@@ -87,6 +100,18 @@ def build(check=False):
         raise ValueError('Each paper must appear exactly once in Publications')
     if len(selected) != len(set(selected)) or not set(selected).issubset(records):
         raise ValueError('Invalid homepage selection')
+    groups = data['related_papers']
+    used = set()
+
+    def render_related(match):
+        opening, key = match.groups()
+        ids = groups[key]
+        if key in used or not ids or len(ids) != len(set(ids)) or not set(ids).issubset(records):
+            raise ValueError(f'Invalid related papers group: {key}')
+        used.add(key)
+        return '\n'.join([opening, *(related_link(records[i]) for i in ids), '</ul>'])
+
+    pages = {}
     for name, body in [('index.html', render_home(data, records)),
                        ('publications.html', render_publications(data, records))]:
         path = ROOT / name
@@ -95,10 +120,16 @@ def build(check=False):
             raise ValueError(f'Missing or duplicate generation markers in {name}')
         before, tail = current.split(START)
         _, after = tail.split(END)
-        updated = before + START + '\n' + body + '\n' + END + after
+        pages[path] = before + START + '\n' + body + '\n' + END + after
+    for name in ('research.html', 'project.html'):
+        path = ROOT / name
+        pages[path] = RELATED_LIST.sub(render_related, path.read_text())
+    if used != set(groups):
+        raise ValueError(f'Missing related paper lists: {set(groups) - used}')
+    for path, updated in pages.items():
         if check:
-            if current != updated:
-                raise SystemExit(f'{name} is stale; run python3 scripts/build_papers.py')
+            if path.read_text() != updated:
+                raise SystemExit(f'{path.name} is stale; run python3 scripts/build_papers.py')
         else:
             path.write_text(updated)
     print(f'{len(records)} records; {len(selected)} selected papers; generated pages {"verified" if check else "updated"}.')

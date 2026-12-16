@@ -4,12 +4,11 @@
       "id": "stem-education-work",
       "title": "Economic Resources, Gender, and Education",
       "papers": [
+        "paper-34",
         "paper-38",
         "paper-35",
-        "paper-34",
         "paper-33",
         "paper-37",
-        "paper-40",
         "paper-39",
         "paper-36"
       ]
@@ -28,6 +27,18 @@
       ]
     }
   ],
+  "related_papers": {
+    "educational-stratification": [
+      "paper-34", "paper-38", "paper-35", "paper-33",
+      "paper-37", "paper-40", "paper-39", "paper-36"
+    ],
+    "digital-work": ["paper-46", "paper-50", "paper-49", "paper-48", "paper-47"],
+    "labor-institutions": ["paper-52", "paper-51", "paper-53", "paper-54"],
+    "epos-2026": ["paper-46", "paper-50"],
+    "epos-2024": ["paper-46", "paper-50", "paper-49", "paper-48"],
+    "fwf-p36789": ["paper-34", "paper-33", "paper-35"],
+    "dissertation": ["paper-34", "paper-33", "paper-35", "paper-39"]
+  },
   "publication_sections": [
     {
       "id": "published-accepted",

@@ -4,7 +4,7 @@ Static academic website at https://xlmmk.com/, published with GitHub Pages from 
 
 ## Pages
 
-- `index.html` — profile, recent news, twelve selected papers, and education
+- `index.html` — profile, recent news, eleven selected papers, and education
 - `research.html` — three research areas, methods, experience, and academic service
 - `publications.html` — complete papers grouped by publication status, with a separate book chapter section
 - `project.html` — research funding, doctoral research, and selected fellowships
@@ -25,13 +25,15 @@ python3 scripts/build_papers.py
 python3 scripts/build_papers.py --check
 ```
 
-The generator replaces only the marked paper blocks in `index.html` and `publications.html`. Both pages remain complete static HTML without JavaScript. Do not edit the generated blocks directly. Homepage titles are plain text; published titles on Publications link to their DOI. Both pages use the same detailed status and summary. Research and Projects contain substantive descriptions and paper titles, without repeating review statuses.
+The generator replaces the marked paper blocks in `index.html` and `publications.html` and the `data-group` lists in `research.html` and `project.html`. Edit the `related_papers` groups in `papers.json` to change those lists. The links use the full titles from the citations and point to the existing Publications IDs. Research and Projects keep their own descriptions without repeating review statuses.
+
+All four pages work as static HTML. Homepage titles are plain text and published titles on Publications link to their DOI. Both pages use the same detailed status and summary. The small `paper-links.js` script opens the linked paper’s summary when available and forwards old homepage bookmarks for papers no longer featured to Publications.
 
 The generator displays each article DOI as `doi.org/…` using the DOI link in the title. For an assigned DOI that does not resolve yet, use `pending_doi` with the bare identifier to display it as text. Once it resolves, link the title and remove `pending_doi`.
 
 ## Presentation as of December 16, 2026
 
-The homepage features eight papers on economic resources, gender, and education, followed by four on gender, work, and labor markets. The education order is BJSE in press, published Sex Roles, AJS, Social Science Research, ESR, Psychological Science, the HSSC assets manuscript, and the housing institutions study. The work order is the conditionally accepted Sex Roles manuscript, WES, RSSM, and the published HSSC gig-economy article. Summaries remain collapsed and open directly on the homepage.
+The homepage features seven papers on economic resources, gender, and education, followed by four on gender, work, and labor markets. The education order is AJS, BJSE in press, published Sex Roles, Social Science Research, ESR, the HSSC assets manuscript, and the housing institutions study. The Psychological Science manuscript remains on Research and Publications. The work order is the conditionally accepted Sex Roles manuscript, WES, RSSM, and the published HSSC gig-economy article. Summaries are collapsed by default.
 
 Publications follows the December 16 CV in these sections:
 
