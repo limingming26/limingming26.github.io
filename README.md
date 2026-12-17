@@ -33,7 +33,7 @@ The generator displays each article DOI as `doi.org/…` using the DOI link in t
 
 ## Presentation as of December 17, 2026
 
-The homepage features seven papers on economic resources, gender, and education, followed by four on gender, work, and labor markets. The education order is AJS, BJSE in press, published Sex Roles, Social Science Research, ESR, the HSSC assets manuscript, and the housing institutions study. The Psychological Science manuscript remains on Research and Publications. The work order is the conditionally accepted Sex Roles manuscript, WES, the labor contracts manuscript submitted to Social Science Research, and the published HSSC gig-economy article. Summaries are collapsed by default.
+The homepage features seven papers on economic resources, gender, and education, followed by four on gender, work, and labor markets. The education order is AJS, published BJSE, published Sex Roles, Social Science Research, ESR, the HSSC assets manuscript, and the housing institutions study. The Psychological Science manuscript remains on Research and Publications. The work order is the conditionally accepted Sex Roles manuscript, WES, the labor contracts manuscript submitted to Social Science Research, and the published HSSC gig-economy article. Summaries are collapsed by default.
 
 Publications follows the December 17 CV in these sections:
 
