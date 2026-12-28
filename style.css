@@ -501,10 +501,17 @@ a:focus-visible, summary:focus-visible {
 .eyebrow,
 .lead,
 .project-card > p,
-.timeline p,
-.citation,
-.research-links li {
+.timeline p:not(.talk-title) {
     text-wrap: balance;
+}
+
+/* Fill each line of a citation or talk title before wrapping at a word. */
+.citation,
+.research-links li,
+.timeline .talk-title {
+    text-wrap: pretty;
+    word-break: normal;
+    overflow-wrap: break-word;
 }
 
 /* Long About paragraphs need normal line lengths on phones. */
