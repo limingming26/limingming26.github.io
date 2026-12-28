@@ -31,16 +31,17 @@ All four pages work as static HTML. Homepage titles are plain text and published
 
 The generator displays each article DOI as `doi.org/…` using the DOI link in the title. For an assigned DOI that does not resolve yet, use `pending_doi` with the bare identifier to display it as text. Once it resolves, link the title and remove `pending_doi`.
 
-## Presentation as of December 19, 2026
+## Presentation as of December 28, 2026
 
 The homepage features seven papers on economic resources, gender, and education, followed by four on gender, work, and labor markets. The education order is AJS, published BJSE, published Sex Roles, Social Science Research, ESR, the HSSC assets manuscript, and the housing institutions study. The Psychological Science manuscript remains on Research and Publications. The work order is the conditionally accepted Sex Roles manuscript, WES, the labor contracts manuscript submitted to Social Science Research, and the published HSSC gig-economy article. Summaries are collapsed by default.
 
-Publications follows the December 19 CV in these sections:
+The Publications page uses five sections. The CV keeps Conditional Acceptance under Journal Manuscripts.
 
 1. Published and Accepted Journal Articles, grouped by Education and Family (6), Work and Labor Market Inequality (7), and Other Interdisciplinary Research (9).
-2. Journal Manuscripts, with separate groups for Conditional Acceptance, Revision and Resubmission, and Submitted or Under Review.
-3. Work in Progress.
-4. Book Chapters.
+2. Conditional Acceptance, directly below the published and accepted articles and excluded from their count.
+3. Journal Manuscripts, with two groups called “Revision and Resubmission” and “Submitted or Under Review”.
+4. Work in Progress.
+5. Book Chapters.
 
 Keep the author-confirmed detailed status labels and journal names. Preserve a clear distinction between the invited chapter in preparation and the volume under contract, with expected publication in June 2027. Do not restore the removed BMC Psychology manuscript without the author's instruction. BMC Psychology may still appear in the reviewer service list.
 

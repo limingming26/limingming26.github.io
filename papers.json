@@ -99,6 +99,18 @@
       ]
     },
     {
+      "id": "conditional-acceptance",
+      "title": "Conditional Acceptance",
+      "nav_title": "Conditional acceptance",
+      "groups": [
+        {
+          "papers": [
+            "paper-46"
+          ]
+        }
+      ]
+    },
+    {
       "id": "review-revision",
       "title": "Journal Manuscripts",
       "nav_title": "Journal manuscripts",
@@ -106,12 +118,6 @@
         "work-labor"
       ],
       "groups": [
-        {
-          "title": "Conditional Acceptance",
-          "papers": [
-            "paper-46"
-          ]
-        },
         {
           "title": "Revision and Resubmission",
           "papers": [
