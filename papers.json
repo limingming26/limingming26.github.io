@@ -68,6 +68,7 @@
             "work-and-labor-market-inequality"
           ],
           "papers": [
+            "paper-46",
             "paper-48",
             "paper-53",
             "paper-49",
@@ -94,18 +95,6 @@
             "paper-64",
             "paper-65",
             "paper-66"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "conditional-acceptance",
-      "title": "Conditional Acceptance",
-      "nav_title": "Conditional acceptance",
-      "groups": [
-        {
-          "papers": [
-            "paper-46"
           ]
         }
       ]
