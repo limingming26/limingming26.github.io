@@ -32,7 +32,7 @@
 
 <section>
 <h2>Economic Resources and Educational Stratification</h2>
-<p>I examine how national economic conditions, household income and assets, and housing institutions shape educational opportunity and gendered specialization. STEM aspirations, field entry, graduation, and the use of credentials in work are central to this research. Cross-national studies draw on UNESCO and TIMSS, while research on Germany and China uses NEPS and CFPS.</p>
+<p>I examine how national economic conditions, household income and assets, and housing institutions shape educational opportunity and gendered specialization. STEM aspirations, field entry, graduation, and the use of credentials in work are central to this research.</p>
 <p>This work distinguishes stages of educational and occupational trajectories, showing how gender gaps vary with family resources, field composition, occupational interests, and opportunities in the labor market. Research on housing reform examines how institutional advantages carry into the next generation’s educational choices.</p>
 <ul class="research-links" data-group="educational-stratification">
 <li><a href="publications.html#paper-34">Economic Opportunity and the Formation of Gendered STEM Aspirations: Security, Returns, and Accessibility</a></li>
@@ -64,7 +64,7 @@
 <section>
 <h2>Labor Market Institutions and Household Inequality</h2>
 <p>I examine gender wage inequality across employment arrangements, social insurance coverage, and ownership sectors in China. These studies consider how wage gaps vary across the distribution and how employment protection is distributed within couples.</p>
-<p>The research uses wage decomposition and selection models to distinguish differences in worker characteristics, wage structures, and sorting across jobs. Related work on educational partner matching extends this interest in inequality within households.</p>
+<p>The research uses wage decomposition and selection models to distinguish differences in worker characteristics, wage structures, and sorting across jobs. I also examine how educational expansion in China changes whom people marry, distinguishing changes in the educational composition of potential partners from changes in marital sorting by education and family background.</p>
 <ul class="research-links" data-group="labor-institutions">
 <li><a href="publications.html#paper-52">Do Contract Wage Gaps Vary with a Spouse’s Contract Status? Comparing Wives and Husbands in China</a></li>
 <li><a href="publications.html#paper-51">Gender wage gaps across the social insurance divide: Distributional evidence from China</a></li>
@@ -74,9 +74,19 @@
 <p class="all-papers"><a href="publications.html">All papers</a></p>
 </section>
 
-<section>
+<section id="data-and-methods">
 <h2>Data and Methods</h2>
-<p>I use UNESCO graduate statistics and survey data from TIMSS, Germany’s National Educational Panel Study (NEPS), the China Family Panel Studies (CFPS), and the China Labor-force Dynamics Survey (CLDS). My quantitative methods include multilevel and longitudinal models, wage decomposition, sample selection models, distributional analysis, and machine learning. My research on platform work also draws on semi-structured interviews.</p>
+<h3>Data Sources</h3>
+<p>My cross-national research draws on TIMSS for students’ occupational aspirations and UNESCO for graduation statistics by field. I also use the World Values Survey (WVS), Pew Research Center data on religion, ILOSTAT, and the World Bank’s World Development Indicators.</p>
+<p>For Germany, I combine student histories from the National Educational Panel Study (NEPS) with state-level labor market indicators from the German Microcensus to examine entry into STEM and subsequent changes of field.</p>
+<p>In China, I use microdata from the 1990, 2000, and 2010 population censuses and the 2005 1% Population Sample Survey. My other sources include the China Family Panel Studies (CFPS), China Labor-force Dynamics Survey (CLDS), China Household Income Project (CHIP), Chinese General Social Survey (CGSS), and Urban Household Survey (UHS).</p>
+<h3>Research Methods</h3>
+<p><strong>Education and careers.</strong> I use multilevel models to study occupational aspirations and two-way fixed effects to track changes in STEM graduation within countries. My TIMSS analyses use jackknife replication and plausible values to account for sampling and measurement uncertainty. In Germany, I use Fairlie decomposition to assess how much of the gender gap in STEM entry reflects differences in students’ interests. In China, multinomial logit models distinguish work in a graduate’s field, work in another field, and nonemployment.</p>
+<p><strong>Wages and employment.</strong> Blinder–Oaxaca decompositions measure how much of a mean wage gap reflects differences in worker characteristics. Recentered influence function (RIF) decompositions extend the comparison across the wage distribution. I use Heckman and Arellano–Bonhomme selection models to examine how selection into jobs affects estimates of wage gaps at the mean and at different quantiles.</p>
+<p><strong>Policy evaluation.</strong> I combine propensity score matching with difference-in-differences to study women’s employment before and after the introduction of China’s universal two-child policy.</p>
+<p><strong>Marital sorting.</strong> I use log-linear and UNIDIFF models to compare how spouses match by education and family background across cohorts. A Shapley decomposition separates shifts in marital sorting from changes in women’s and men’s college attainment.</p>
+<p><strong>Machine learning.</strong> I compare random forests, neural networks, and gradient-boosted trees to predict entry into gig work and use SHAP values to interpret the predictions. In my study of household income and STEM choice, double machine learning allows for nonlinearities and interactions among control variables.</p>
+<p><strong>Interview research.</strong> My coauthors and I use thematic analysis of semi-structured interviews to compare how women ride-hailing drivers in China respond to passenger complaints and platform rules. Follow-up interviews allow us to trace changes in their working lives.</p>
 </section>
 
 <section>
@@ -113,7 +123,7 @@
 
 </main>
 <footer class="site-footer">
-        <p>© 2026 Mingming Li. Last updated December 28, 2026.</p>
+        <p>© 2026 Mingming Li. Last updated December 30, 2026.</p>
     </footer>
 </body>
 </html>
