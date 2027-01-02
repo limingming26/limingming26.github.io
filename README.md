@@ -4,7 +4,7 @@ Static academic website at https://xlmmk.com/, published with GitHub Pages from 
 
 ## Pages
 
-- `index.html` — profile, recent news, eleven selected papers, and education
+- `index.html` — profile, recent news, twelve selected papers, and education
 - `research.html` — three research areas, methods, experience, and academic service
 - `publications.html` — complete papers grouped by publication status, with a separate book chapter section
 - `project.html` — research funding, doctoral research, and selected fellowships
@@ -31,9 +31,9 @@ All four pages work as static HTML. Homepage titles are plain text and published
 
 The generator displays each article DOI as `doi.org/…` using the DOI link in the title. For an assigned DOI that does not resolve yet, use `pending_doi` with the bare identifier to display it as text. Once it resolves, link the title and remove `pending_doi`.
 
-## Presentation as of December 30, 2026
+## Presentation as of January 2, 2027
 
-The homepage features seven papers on economic resources, gender, and education, followed by four on gender, work, and labor markets. The education order is AJS, published BJSE, published Sex Roles, Social Science Research, ESR, the HSSC assets manuscript, and the housing institutions study. The Psychological Science manuscript remains on Research and Publications. The work order is the conditionally accepted Sex Roles manuscript, WES, the labor contracts manuscript submitted to Social Science Research, and the published HSSC gig-economy article. Summaries are collapsed by default.
+The homepage features eight papers on economic resources, gender, and education, followed by four on gender, work, and labor markets. The education order is AJS, published BJSE, the solo manuscript submitted to The British Journal of Sociology, published Sex Roles, Social Science Research, ESR, the HSSC assets manuscript, and the housing institutions study. The Psychological Science manuscript remains on Research and Publications. The work order is the conditionally accepted Sex Roles manuscript, WES, the labor contracts manuscript submitted to Social Science Research, and the published HSSC gig-economy article. Summaries are collapsed by default.
 
 The Publications page uses four sections. The Publications page and the CV both list the Sex Roles manuscript first under Work and Labor Market Inequality within Published and Accepted Journal Articles. Both retain the explicit “Conditionally accepted” status.
 
